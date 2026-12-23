@@ -1,3 +1,9 @@
+<!-- PC-C-GOVERNANCE-HEADER:START -->
+> **C 仓库全局治理继承**（开工前 fresh-read `tevriqorg/context` 当前 `main`）
+> 必读：[`governance/AI_MISTAKES.md`](https://github.com/tevriqorg/context/blob/main/governance/AI_MISTAKES.md) · [`AGENTS.md`](https://github.com/tevriqorg/context/blob/main/AGENTS.md)
+> 全局红线：默认简体中文（代码/标识保留英文）｜禁密钥/签名/真实姓名/私人邮箱/内网原始数据入 Git｜GitHub 面向人记录附 `By <AgentName>`（禁入正文末尾）｜短期分支合并后删除｜`mac-mini-m6` 下载/构建遵守「P1 `BACKGROUND` 优先 → 国内镜像 → >100 MB 须本人批准」。
+<!-- PC-C-GOVERNANCE-HEADER:END -->
+
 # AGENTS.md
 
 ## Authority
